@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jgg521精工厂官网中文版_jgg521精工厂游戏品牌_精品制造玩家社区</title>
+<meta name="description" content="jgg521精工厂官网中文版，专注精品游戏化制造体验，提供jgg521精工厂下载指引、玩法解析、版本更新与玩家社区服务。">
+<meta name="keywords" content="jgg521精工厂,jgg521精工厂官网中文版,精工厂游戏,jgg521精工厂下载">
+<meta name="author" content="jgg521精工厂">
+<meta property="og:title" content="jgg521精工厂官网中文版">
+<meta property="og:description" content="jgg521精工厂官网中文版，精品游戏化制造体验与玩家社区。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1b1f2a;
+  --ink-soft:#4a5164;
+  --paper:#f4f6fb;
+  --card:#ffffff;
+  --primary:#2f6bff;
+  --primary-dark:#1d4ed8;
+  --accent:#ff7a45;
+  --accent-soft:#fff1ea;
+  --line:#e3e8f2;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,38,84,.08);
+  --shadow-hover:0 16px 40px rgba(24,38,84,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul{list-style:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--primary);color:#fff}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;height:68px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.06rem;letter-spacing:.3px;color:var(--primary-dark);white-space:nowrap}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),#7aa2ff 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(47,107,255,.35);
+}
+.main-nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.main-nav a{padding:.5rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink-soft);transition:.25s;font-weight:500}
+.main-nav a:hover{background:rgba(47,107,255,.09);color:var(--primary-dark)}
+.main-nav a.active{color:var(--primary-dark);background:rgba(47,107,255,.12)}
+.nav-toggle{display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.3s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(3rem,7vw,6rem) 0 clamp(2.5rem,5vw,4.5rem);background:linear-gradient(160deg,#eaf0ff 0%,#f7f9ff 45%,#fff6f1 100%)}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;background:radial-gradient(circle,rgba(47,107,255,.16),transparent 65%);border-radius:50%;z-index:0}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,4vw,3.5rem);align-items:center}
+.badge{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);color:var(--primary-dark);padding:.35rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;box-shadow:var(--shadow)}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+h1{font-size:clamp(1.9rem,3.6vw,2.85rem);line-height:1.28;letter-spacing:-.5px;margin:1rem 0 .9rem}
+h1 em{font-style:normal;color:var(--primary);background:linear-gradient(transparent 62%,rgba(255,122,69,.28) 62%)}
+.hero-lead{color:var(--ink-soft);font-size:clamp(.98rem,1.15vw,1.08rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.96rem;transition:.25s;border:1px solid transparent}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 10px 24px rgba(47,107,255,.32)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);box-shadow:0 14px 30px rgba(47,107,255,.42)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary-dark);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--primary-dark);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow-hover);border:6px solid #fff;aspect-ratio:4/3;object-fit:cover}
+.float-card{position:absolute;background:#fff;border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow-hover);font-size:.82rem;font-weight:600;display:flex;align-items:center;gap:.55rem;border:1px solid var(--line)}
+.float-card b{color:var(--primary-dark)}
+.fc-1{bottom:8%;left:-6%;animation:floaty 5s ease-in-out infinite}
+.fc-2{top:6%;right:-4%;animation:floaty 5s ease-in-out infinite .8s}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+
+/* sections */
+section{padding:clamp(3rem,6vw,5rem) 0}
+.sec-head{max-width:64ch;margin-bottom:clamp(1.6rem,3vw,2.6rem)}
+.sec-kicker{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:1.6px;color:var(--accent);text-transform:uppercase;margin-bottom:.5rem}
+h2{font-size:clamp(1.45rem,2.5vw,2.05rem);line-height:1.35;letter-spacing:-.3px}
+h3{font-size:1.1rem;line-height:1.5}
+.sec-head p{color:var(--ink-soft);margin-top:.75rem;font-size:.98rem}
+
+/* feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;transition:.3s;box-shadow:0 4px 14px rgba(24,38,84,.04)}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:rgba(47,107,255,.35)}
+.card-ico{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;margin-bottom:1rem;background:linear-gradient(135deg,rgba(47,107,255,.14),rgba(255,122,69,.18));font-size:1.2rem}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--ink-soft);font-size:.93rem}
+.card-tag{display:inline-block;margin-top:.9rem;font-size:.76rem;font-weight:700;padding:.2rem .6rem;border-radius:7px;background:var(--accent-soft);color:#b8451b}
+
+/* showcase / filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{padding:.5rem 1.05rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.88rem;font-weight:600;color:var(--ink-soft);transition:.22s}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.on{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 8px 18px rgba(47,107,255,.28)}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;min-width:230px}
+.search-box input{border:none;outline:none;background:transparent;font-size:.9rem;width:100%;color:var(--ink);font-family:inherit}
+.search-box button{background:var(--primary);color:#fff;border-radius:999px;padding:.35rem .9rem;font-size:.82rem;font-weight:700}
+.showcase{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.2rem}
+.item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.3s;display:flex;flex-direction:column}
+.item:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.item img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.item-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.item-body .k{font-size:.74rem;font-weight:800;color:var(--primary);letter-spacing:.6px;margin-bottom:.4rem}
+.item-body h3{font-size:1rem;margin-bottom:.45rem}
+.item-body p{font-size:.87rem;color:var(--ink-soft);flex:1}
+.item-foot{display:flex;align-items:center;gap:.6rem;margin-top:1rem;font-size:.82rem;color:var(--ink-soft)}
+.like-btn,.fav-btn{display:inline-flex;align-items:center;gap:.3rem;padding:.32rem .68rem;border-radius:9px;border:1px solid var(--line);font-size:.8rem;font-weight:700;color:var(--ink-soft);transition:.22s;background:#fff}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:#c4491c}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c4491c}
+.fav-btn.saved{background:rgba(47,107,255,.1);border-color:var(--primary);color:var(--primary-dark)}
+.empty-state{grid-column:1/-1;text-align:center;padding:3rem 1rem;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* split section */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.para-list{margin-top:1.2rem;display:grid;gap:.85rem}
+.para-list li{display:flex;gap:.75rem;font-size:.94rem;color:var(--ink-soft)}
+.para-list li b{color:var(--ink)}
+.dot{flex:0 0 auto;width:22px;height:22px;border-radius:7px;background:rgba(47,107,255,.13);color:var(--primary-dark);display:grid;place-items:center;font-size:.72rem;font-weight:800;margin-top:.28rem}
+
+/* timeline */
+.timeline{border-left:2px solid var(--line);margin-left:.6rem;padding-left:1.6rem;display:grid;gap:1.6rem}
+.tl-item{position:relative}
+.tl-item::before{content:"";position:absolute;left:-2.06rem;top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--primary);border:3px solid var(--paper);box-shadow:0 0 0 2px rgba(47,107,255,.25)}
+.tl-date{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.5px}
+.tl-item h3{font-size:1.02rem;margin:.3rem 0 .4rem}
+.tl-item p{font-size:.9rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:880px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.25s}
+.faq-item.open{border-color:rgba(47,107,255,.4);box-shadow:var(--shadow)}
+.faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.05rem 1.2rem;font-weight:700;font-size:.96rem;text-align:left}
+.faq-q .pm{flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:rgba(47,107,255,.1);color:var(--primary-dark);display:grid;place-items:center;font-weight:800;transition:.25s}
+.faq-item.open .pm{background:var(--primary);color:#fff;transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.92rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.15rem}
+
+/* cta */
+.cta-band{background:linear-gradient(135deg,#1a3d9e,#2f6bff 60%,#ff7a45 130%);border-radius:24px;padding:clamp(2rem,5vw,3.4rem);color:#fff;text-align:center;box-shadow:0 22px 50px rgba(29,78,216,.3);position:relative;overflow:hidden}
+.cta-band::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 20%,rgba(255,255,255,.22),transparent 45%),radial-gradient(circle at 85% 80%,rgba(255,255,255,.16),transparent 40%)}
+.cta-band h2{position:relative;color:#fff}
+.cta-band p{position:relative;margin:.9rem auto 1.8rem;max-width:52ch;opacity:.92;font-size:.96rem}
+.cta-band .btn-primary{background:#fff;color:var(--primary-dark);box-shadow:0 12px 26px rgba(10,20,60,.28);position:relative}
+.cta-band .btn-primary:hover{background:#f2f6ff}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.4);color:#fff;position:relative}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.24)}
+
+/* footer */
+.site-footer{background:#141a2b;color:#aab3c7;padding:clamp(2.6rem,5vw,3.6rem) 0 1.4rem;margin-top:clamp(1rem,3vw,2rem)}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.94rem;margin-bottom:.9rem}
+.site-footer p{font-size:.86rem;line-height:1.85}
+.footer-links a{display:block;font-size:.86rem;padding:.24rem 0;transition:.2s}
+.footer-links a:hover{color:#fff;padding-left:4px}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#7c879e}
+.footer-bottom a:hover{color:#fff}
+
+/* utils */
+.toast{position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);background:#141a2b;color:#fff;padding:.75rem 1.4rem;border-radius:12px;font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:0 14px 34px rgba(0,0,0,.28)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:1.4rem;bottom:1.6rem;width:46px;height:46px;border-radius:14px;background:var(--primary);color:#fff;display:grid;place-items:center;box-shadow:0 12px 26px rgba(47,107,255,.4);opacity:0;pointer-events:none;transition:.3s;z-index:100;font-size:1.05rem}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(-4px)}
+.modal-mask{position:fixed;inset:0;background:rgba(15,22,40,.55);backdrop-filter:blur(3px);display:grid;place-items:center;padding:1.2rem;opacity:0;pointer-events:none;transition:.28s;z-index:130}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.7rem;box-shadow:0 30px 70px rgba(0,0,0,.3);transform:translateY(14px);transition:.28s}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.9rem;color:var(--ink-soft)}
+.modal-close{position:absolute;top:1rem;right:1rem}
+.modal-actions{display:flex;gap:.7rem;margin-top:1.3rem;flex-wrap:wrap}
+.field{width:100%;border:1px solid var(--line);border-radius:11px;padding:.7rem .9rem;font-size:.9rem;font-family:inherit;margin-top:.9rem;outline:none}
+.field:focus{border-color:var(--primary)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .hero-visual{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .fc-1{left:0}
+  .fc-2{right:0}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:.2rem;padding:.8rem 5vw 1.2rem;
+    max-height:0;overflow:hidden;opacity:0;transition:.32s;box-shadow:0 16px 34px rgba(24,38,84,.1);
+  }
+  .main-nav.open{max-height:420px;opacity:1;padding:.8rem 5vw 1.2rem}
+  .main-nav a{padding:.75rem .9rem;border-radius:10px}
+  .grid-3{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .float-card{font-size:.76rem;padding:.55rem .75rem}
+}
+@media (max-width:480px){
+  .showcase{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="jgg521精工厂官网中文版首页">
+      <span class="logo-mark">JGG</span>
+      <span>jgg521精工厂</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#brand" class="active">品牌概览</a>
+      <a href="#features">核心特色</a>
+      <a href="#showcase">作品展示</a>
+      <a href="#guide">玩法指南</a>
+      <a href="#news">版本动态</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><i></i>中文版持续更新 · 2026 全新里程碑</span>
+        <h1 id="hero-title"><em>jgg521精工厂官网中文版</em>：把精品制造当成一场可玩的手艺</h1>
+        <p class="hero-lead">
+          jgg521精工厂以“精细、稳定、可玩”为准则，将流水线制造的严谨与游戏化体验的乐趣结合。中文版官网集中提供版本资讯、操作指引、作品档案与社区互动，帮助每一位玩家快速理解精工厂的运转逻辑，把复杂的生产流程拆成清晰、可控、有成就感的小目标。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#showcase">浏览精选作品 →</a>
+          <a class="btn btn-ghost" href="#guide">查看玩法指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128</strong><span>已归档的精工方案</span></div>
+          <div><strong>36</strong><span>中文版功能模块</span></div>
+          <div><strong>97.4%</strong><span>玩家流程完成率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=70" alt="jgg521精工厂中文版中的精密装配流水线与设备操作场景">
+        <div class="float-card fc-1"><b>实时</b> 产线效率 92%</div>
+        <div class="float-card fc-2"><b>新版本</b> 12月更新上线</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRAND -->
+  <section id="brand" aria-labelledby="brand-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Brand Overview</span>
+        <h2 id="brand-title">关于 jgg521精工厂：一种被认真对待的制造乐趣</h2>
+        <p>
+          jgg521精工厂的出发点很朴素——把人们熟悉的“工厂”重新交到玩家手里。这里有清晰的工序、可衡量的产出、需要反复打磨的工艺细节，也有把零件拼成体系时的满足感。中文版在保留核心机制的同时，重新安排了引导节奏与术语表，让第一次接触精工厂的人也能在十分钟内上手，让熟悉它的老玩家依然有足够的深度可挖。
+        </p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=900&q=70" alt="jgg521精工厂中文版展示的精密零件与制造工艺细节">
+        <div>
+          <h3>三条贯穿始终的设计信条</h3>
+          <ul class="para-list">
+            <li><span class="dot">1</span><span><b>工序可读。</b>每一条产线都有明确的输入、输出与节拍，玩家不需要靠猜测来理解 jgg521精工厂的运行逻辑。</span></li>
+            <li><span class="dot">2</span><span><b>成长可感。</b>从单台设备到多段协同，每一次扩建都能在数据面板上看到真实变化，而不是抽象数值的堆叠。</span></li>
+            <li><span class="dot">3</span><span><b>社区可参与。</b>中文版内置方案分享与评论机制，优秀的精工厂布局可以被收藏、被讨论、被复刻。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Core Features</span>
+        <h2 id="features-title">精工厂中文版的四个核心特色</h2>
+        <p>围绕“看得懂、做得到、值得反复优化”，jgg521精工厂官网中文版把产品能力拆解成四个玩家最容易感知的维度。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-ico">⚙️</div>
+          <h3>模块化产线设计</h3>
+          <p>设备以模块形式拼接，进料、加工、检验、包装四类节点可以自由排布。玩家能在一个画面里看清整条精工厂流水线，随时调整顺序，比试不同布局下的产出效率。</p>
+          <span class="card-tag">自由布局</span>
+        </article>
+        <article class="card">
+          <div class="card-ico">📊</div>
+          <h3>数据面板与节拍分析</h3>
+          <p>中文版新增节拍统计视图，用工时、良率、瓶颈占比三项指标说明问题出在哪一环。数据随时间滚动更新，让优化有依据，而不是凭感觉反复试错。</p>
+          <span class="card-tag">可量化</span>
+        </article>
+        <article class="card">
+          <div class="card-ico">🧩</div>
+          <h3>工艺挑战关卡</h3>
+          <p>不同关卡给出不同的原料组合与目标产量，例如在有限空间里完成多品类混产。挑战失败不会清空进度，玩家可以带着新思路反复推演。</p>
+          <span class="card-tag">高复玩</span>
+        </article>
+        <article class="card">
+          <div class="card-ico">🤝</div>
+          <h3>方案共享与收藏</h3>
+          <p>把自己的产线导出为方案卡，附上节奏说明与优化心得，发布到社区后其他玩家可收藏、点赞、评论。中文版的共享页支持按难度和品类筛选。</p>
+          <span class="card-tag">社区驱动</span>
+        </article>
+        <article class="card">
+          <div class="card-ico">🈶</div>
+          <h3>完整中文本地化</h3>
+          <p>术语、提示、错误说明全部经过重写，避免生硬直译。设备名称与工序动词保持统一命名，新玩家读一遍引导就能正确理解每组按钮的作用。</p>
+          <span class="card-tag">本地化</span>
+        </article>
+        <article class="card">
+          <div class="card-ico">🛡️</div>
+          <h3>稳定与性能优先</h3>
+          <p>中文版对主循环做了拆分处理，长时间挂机不易卡顿，产线规模扩大后仍能保持流畅交互。低配置设备可开启轻量渲染模式，保留全部逻辑功能。</p>
+          <span class="card-tag">流畅体验</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWCASE -->
+  <section id="showcase" aria-labelledby="showcase-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Showcase</span>
+        <h2 id="showcase-title">精选精工方案展示与筛选</h2>
+        <p>以下方案来自 jgg521精工厂中文版的社区精选，覆盖装配、检验、混产与瓶颈优化四大方向。点击标签筛选，或用搜索框按名称、要点快速定位。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip on" data-filter="all">全部</button>
+        <button class="chip" data-filter="装配">装配工艺</button>
+        <button class="chip" data-filter="检验">检验流程</button>
+        <button class="chip" data-filter="混产">多品类混产</button>
+        <button class="chip" data-filter="瓶颈">瓶颈优化</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索方案或要点…" aria-label="搜索精工厂方案">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="showcase" id="showcaseGrid">
+
+        <article class="item" data-cat="装配" data-name="双线并行装配台 高节拍">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=700&q=70" alt="jgg521精工厂双线并行装配台方案展示">
+          <div class="item-body">
+            <span class="k">装配工艺</span>
+            <h3>双线并行装配台</h3>
+            <p>两条装配线共用进料缓冲，节拍对齐后整体效率提升约两成，适合有稳定原料供给的中期阶段。</p>
+            <div class="item-foot">
+              <button class="like-btn" data-count="248">♡ <span>248</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="检验" data-name="分级检验通道 良率闭环">
+          <img src="https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=700&q=70" alt="jgg521精工厂分级检验通道与良率闭环方案">
+          <div class="item-body">
+            <span class="k">检验流程</span>
+            <h3>分级检验通道</h3>
+            <p>按精度需求设置三级检验节点，把返工品引回对应工序，减少无效搬运，让良率形成闭环。</p>
+            <div class="item-foot">
+              <button class="like-btn" data-count="176">♡ <span>176</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="混产" data-name="三品类混产 柔性排程">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="jgg521精工厂三品类柔性混产排程方案">
+          <div class="item-body">
+            <span class="k">多品类混产</span>
+            <h3>三品类柔性混产</h3>
+            <p>通过可切换工装与共用中段设备，在一条产线上完成三种图纸的生产，切换损耗控制在可接受区间。</p>
+            <div class="item-foot">
+              <button class="like-btn" data-count="312">♡ <span>312</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="瓶颈" data-name="瓶颈识别 瓶颈迁移对策">
+          <img src="https://images.unsplash.com/photo-1590959651373-a3db0f38a961?auto=format&fit=crop&w=700&q=70" alt="jgg521精工厂瓶颈识别与瓶颈迁移对策方案">
+          <div class="item-body">
+            <span class="k">瓶颈优化</span>
+            <h3>瓶颈识别与迁移对策</h3>
+            <p>先定位最慢节点，再通过缓冲容量与设备配比把瓶颈向上游迁移，避免单点堆料造成全线停摆。</p>
+            <div class="item-foot">
+              <button class="like-btn" data-count="205">♡ <span>205</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="装配" data-name="紧凑型装配单元 小空间">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=700&q=70" alt="jgg521精工厂紧凑型装配单元方案">
+          <div class="item-body">
+            <span class="k">装配工艺</span>
+            <h3>紧凑型装配单元</h3>
+            <p>为小场地设计的折返式布局，把四道装配工序压在极小空间内，适合挑战关卡的高密度目标。</p>
+            <div class="item-foot">
+              <button class="like-btn" data-count="141">♡ <span>141</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="检验" data-name="全检抽检组合 成本平衡">
+          <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=700&q=70" alt="jgg521精工厂全检与抽检组合检验方案">
+          <div class="item-body">
+            <span class="k">检验流程</span>
+            <h3>全检抽检组合策略</h3>
+            <p>高价值件走全检、标准件走抽检，把检验资源集中在关键部位，在质量与效率之间取到平衡点。</p>
+            <div class="item-foot">
+              <button class="like-btn" data-count="98">♡ <span>98</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Getting Started</span>
+        <h2 id="guide-title">精工厂入门四步：从这里开始你的第一条产线</h2>
+        <p>不必一开始就追求完美布局。按照下面四个步骤推进，通常在两到三个关卡后就能形成自己的节奏感。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>循序渐进的推进方式</h3>
+          <ul class="para-list">
+            <li><span class="dot">①</span><span><b>先打通一条最简产线。</b>只放一台加工设备和一个出料点，确认原料能顺利变成成品，理解 jgg521精工厂最基本的节拍概念。</span></li>
+            <li><span class="dot">②</span><span><b>再加一段瓶颈工序。</b>观察数据面板里哪一环排队最久，先给这一环增加缓冲或设备，再考虑整体扩建。</span></li>
+            <li><span class="dot">③</span><span><b>引入检验与返工分支。</b>把不合格品导向独立回路，避免它们污染主线，这是效率跃升的关键一步。</span></li>
+            <li><span class="dot">④</span><span><b>复制并微调。</b>把跑通的段落保存为方案，在新关卡里复用再微调，逐步积累自己的精工厂经验库。</span></li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=900&q=70" alt="玩家在 jgg521精工厂中文版中规划产线布局的场景">
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Updates</span>
+        <h2 id="news-title">jgg521精工厂中文版版本动态</h2>
+        <p>中文版保持稳定更新节奏，以下是近期值得关注的几项变化。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <span class="tl-date">2026年12月 · 冬季版本</span>
+          <h3>节拍分析面板重做，新增瓶颈热力提示</h3>
+          <p>数据面板改为分栏展示，工时可与技术节拍直接对比。当某一段连续排队超过设定阈值时，产线图会显示热力标记，帮助玩家快速定位问题工序，而不必逐台设备翻看。</p>
+        </article>
+        <article class="tl-item">
+          <span class="tl-date">2026年10月 · 社区更新</span>
+          <h3>方案卡导出与标签筛选上线</h3>
+          <p>玩家可以将自己的产线导出为可分享的方案卡，附上关键参数与优化备注。社区页新增品类与难度双维度筛选，收藏列表支持自定义分组，方便回看自己反复参考的布局。</p>
+        </article>
+        <article class="tl-item">
+          <span class="tl-date">2026年8月 · 体验优化</span>
+          <h3>新手引导重写，术语表全面统一</h3>
+          <p>中文版重写了前六个关卡的引导文案，把原本零散的提示整合成一条完整动线。同时统一了设备名称与工序动词的表述，减少同一概念多种叫法带来的理解成本。</p>
+        </article>
+        <article class="tl-item">
+          <span class="tl-date">2026年6月 · 性能更新</span>
+          <h3>轻量渲染模式与挂机稳定性改进</h3>
+          <p>新增轻量渲染模式，在保留全部逻辑计算的前提下降低画面开销。主循环做了任务拆分，长时间运行后内存占用趋于平稳，大型产线的交互响应也更为跟手。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2 id="faq-title">关于 jgg521精工厂中文版的常见问题</h2>
+        <p>下面整理了玩家在社区与客服渠道中问得最多的几个问题，点击问题即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>jgg521精工厂官网中文版和其他渠道的内容一致吗？</span>
+            <span class="pm">+</span>
+          </button>
+          <div class="faq-a"><p>官网中文版集中呈现全部版本动态、玩法说明与社区精选方案，是信息更新最及时的入口。版本说明与功能列表会随更新同步调整，玩家可在此核对最新内容，避免参考到过期信息。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>新手应该先做装配还是先做检验？</span>
+            <span class="pm">+</span>
+          </button>
+          <div class="faq-a"><p>建议先完成装配主线，理解节拍与产出关系，再引入检验分支。检验环节会带来额外的返工路径，如果主线本身还不稳定，过早加入检验反而会让问题点变多、更难定位。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>产线规模扩大后变慢，有什么改善办法？</span>
+            <span class="pm">+</span>
+          </button>
+          <div class="faq-a"><p>可以开启轻量渲染模式，并把连续作业的较长产线按功能段拆分，减少单画面的节点数量。同时清理不再使用的临时缓冲点位，对整体流畅度也有帮助。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>方案卡被别人收藏后，我能看到数据吗？</span>
+            <span class="pm">+</span>
+          </button>
+          <div class="faq-a"><p>可以在个人方案页查看收藏数、点赞数与评论内容。中文版会区分显示不同来源的互动数据，方便玩家了解自己的布局思路在哪些方向上受到更多关注。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>挑战关卡失败会损失进度吗？</span>
+            <span class="pm">+</span>
+          </button>
+          <div class="faq-a"><p>不会。挑战失败后已完成的产线结构仍可保留，玩家可以回到布局界面修改配置再重新开始。这样设计的目的是鼓励反复推演，把失败当成一次数据反馈而非惩罚。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-label="加入精工厂社区">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>把你的精工厂方案，留在中文版社区</h2>
+        <p>无论是刚跑通的第一条产线，还是反复打磨的高效布局，都值得被记录。加入社区，与其他玩家交流节拍心得，让下一次优化更有把握。</p>
+        <div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap">
+          <button class="btn btn-primary" id="openModalBtn">投稿我的方案</button>
+          <button class="btn btn-ghost" id="copyLinkBtn">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top" style="color:#fff">
+          <span class="logo-mark">JGG</span>
+          <span>jgg521精工厂官网中文版</span>
+        </a>
+        <p style="margin-top:.9rem">专注精品游戏化制造体验的中文官方入口，提供版本资讯、玩法指南、方案展示与玩家社区互动服务。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <div class="footer-links">
+          <a href="#brand">品牌概览</a>
+          <a href="#features">核心特色</a>
+          <a href="#showcase">作品展示</a>
+          <a href="#guide">玩法指南</a>
+        </div>
+      </div>
+      <div>
+        <h4>内容索引</h4>
+        <div class="footer-links">
+          <a href="#news">版本动态</a>
+          <a href="#faq">常见问题</a>
+          <a href="#showcase">方案筛选</a>
+          <a href="#top">回到顶部</a>
+        </div>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <p>jgg521精工厂 · 精工厂中文版 · 精工厂玩法 · 精工厂方案</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 jgg521精工厂官网中文版 · 保留所有权利</span>
+      <span>页面更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal" style="position:relative">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗" style="font-size:1.2rem;color:#8a93a8">✕</button>
+    <h3 id="modalTitle">投稿我的精工厂方案</h3>
+    <p>填写方案名称与一句话要点，我们会整理后加入社区精选展示。投稿仅用于展示交流。</p>
+    <input class="field" id="submitName" type="text" placeholder="方案名称，例如：单线双机装配">
+    <input class="field" id="submitDesc" type="text" placeholder="一句话要点，例如：缓冲前置，节拍对齐">
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="submitBtn">提交投稿</button>
+      <button class="btn btn-ghost" id="cancelBtn">取消</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#showcaseGrid .item'));
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(it){
+      var catOk = (currentCat === 'all') || (it.dataset.cat === currentCat);
+      var text = (it.dataset.name + ' ' + it.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var ok = catOk && kwOk;
+      it.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var empty = document.getElementById('emptyState');
+    if(!shown){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty-state';
+        empty.id = 'emptyState';
+        empty.textContent = '没有找到匹配的精工厂方案，换个关键词或切换标签再试试。';
+        document.getElementById('showcaseGrid').appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      c.classList.add('on');
+      currentCat = c.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选展示方案');
+  });
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  function openModal(){ mask.classList.add('show'); document.getElementById('submitName').focus(); }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('openModalBtn').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('cancelBtn').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    var n = document.getElementById('submitName').value.trim();
+    if(!n){ showToast('请先填写方案名称'); return; }
+    closeModal();
+    document.getElementById('submitName').value = '';
+    document.getElementById('submitDesc').value = '';
+    showToast('投稿已收到，感谢分享你的精工厂方案');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本站链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('请手动复制地址栏中的链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"jgg521精工厂官网中文版",
+  "alternateName":"jgg521精工厂",
+  "url":"https://www.jgg521.example.cn/",
+  "description":"jgg521精工厂官网中文版，专注精品游戏化制造体验，提供版本资讯、玩法指南、方案展示与玩家社区服务。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"jgg521精工厂",
+    "url":"https://www.jgg521.example.cn/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"jgg521精工厂",
+  "slogan":"精细、稳定、可玩",
+  "description":"jgg521精工厂是以精密制造与游戏化体验结合的中文品牌，提供模块化产线设计、数据面板与方案共享等能力。"
+}
+</script>
+</body>
+</html>
